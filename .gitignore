@@ -1,0 +1,12 @@
+.env
+agent_hand_rolled.py
+agent.py
+agent.log
+react.py
+request.py
+restart_demo.py
+roundtrip.py
+session5_hardening.md
+tools.py
+crm.db
+checkpoints.db
